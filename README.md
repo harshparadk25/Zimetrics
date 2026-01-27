@@ -2,6 +2,9 @@
 
 A simple Single Page Application to track your homework assignments.
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/b1f402aa-b12c-4474-a92f-7984e9638d5d" />
+
+
 ## Features
 
 - ✅ Add homework tasks
